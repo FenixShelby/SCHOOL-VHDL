@@ -1,0 +1,53 @@
+$date
+  Thu Aug 14 15:23:34 2025
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module tb_shift_left $end
+$var reg 8 ! operand_1[7:0] $end
+$var reg 8 " result[7:0] $end
+$scope module uut $end
+$var reg 8 # operand_1[7:0] $end
+$var reg 8 $ result[7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b00000000 !
+b00000000 "
+b00000000 #
+b00000000 $
+#10000000
+b11111111 !
+b11111110 "
+b11111111 #
+b11111110 $
+#20000000
+b10101010 !
+b01010100 "
+b10101010 #
+b01010100 $
+#30000000
+b10000000 !
+b00000000 "
+b10000000 #
+b00000000 $
+#40000000
+b00000001 !
+b00000010 "
+b00000001 #
+b00000010 $
+#50000000
+b01100110 !
+b11001100 "
+b01100110 #
+b11001100 $
+#60000000

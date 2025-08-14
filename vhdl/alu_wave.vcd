@@ -1,0 +1,25 @@
+$date
+  Thu Jul 31 13:29:39 2025
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module alu $end
+$var reg 4 ! opcode[3:0] $end
+$var reg 8 " operand_1[7:0] $end
+$var reg 8 # operand_2[7:0] $end
+$var reg 8 $ result[7:0] $end
+$upscope $end
+$enddefinitions $end
+#0
+bUUUU !
+bUUUUUUUU "
+bUUUUUUUU #
+bZZZZZZZZ $
